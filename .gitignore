@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-single
+dist-ssr
+*.tsbuildinfo
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# tsc -b composite emit for config files
+vite.config.js
+vite.config.d.ts
+vite.singlefile.config.js
+vite.singlefile.config.d.ts
